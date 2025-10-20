@@ -1,0 +1,259 @@
+{
+  "billboard": [
+    {
+      "id": 1,
+      "name": "Petcho Cover 2025",
+      "filename": "2025-01-31-petcho-cover-02.jpg",
+      "imageId": "rbxassetid://89590232110023",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": true,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 2,
+      "name": "Petcho Goat Milk Banner",
+      "filename": "2025-05-29-petcho-นมแพะผสมเนื้อไก่-Bn.jpg",
+      "imageId": "rbxassetid://77844215506195",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": true,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 3,
+      "name": "Petcho 6 Step Banner",
+      "filename": "2025-05-30-petcho-6-Step-Banner.jpg",
+      "imageId": "rbxassetid://72722089855009",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": true,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 4,
+      "name": "2025-06-05-petcho-Goat milk collection-1.1",
+      "filename": "2025-06-05-petcho-Goat milk collection-1.1.jpg",
+      "imageId": "",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": true,
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "id": 4,
+      "name": "2025-08-09-Petcho-PET-CLEAN113",
+      "filename": "2025-08-09-Petcho-PET-CLEAN113.jpg",
+      "imageId": "",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": false,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 4,
+      "name": "2025-08-09-petcho-PET-CLEAN65",
+      "filename": "2025-08-09-petcho-PET-CLEAN65.jpg",
+      "imageId": "",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": false,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 4,
+      "name": "2025-08-26-petcho-PET-CLEAN110-banner",
+      "filename": "2025-08-26-petcho-PET-CLEAN110-banner.jpg",
+      "imageId": "",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": false,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 4,
+      "name": "2025-08-28-PET-CATLITTER03-Banner",
+      "filename": "2025-08-28-PET-CATLITTER03-Banner.jpg",
+      "imageId": "",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": false,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": 4,
+      "name": "Petcho-日常欢迎banner",
+      "filename": "Petcho-日常欢迎banner.png",
+      "imageId": "",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": false,
+      "width": 1200,
+      "height": 670
+    }
+  ],
+  "square": [
+    {
+      "id": 1,
+      "name": "Line Ad 1",
+      "filename": "2025-09-30-petcho-line-ad-1.jpg",
+      "imageId": "",
+      "duration": 8,
+      "active": true,
+      "uploadedToRoblox": false,
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "id": 2,
+      "name": "Line Ad 2",
+      "filename": "2025-09-30-petcho-line-ad-2.jpg",
+      "imageId": "",
+      "duration": 8,
+      "active": true,
+      "uploadedToRoblox": false,
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "id": 3,
+      "name": "2025-08-15-New-Arrival-PET-CLEAN114-new-03",
+      "filename": "2025-08-15-New-Arrival-PET-CLEAN114-new-03.png",
+      "imageId": "",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": false,
+      "width": 4500,
+      "height": 4500
+    },
+    {
+      "id": 3,
+      "name": "2025-09-30-petcho-line-ad-3",
+      "filename": "2025-09-30-petcho-line-ad-3.jpg",
+      "imageId": "",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": false,
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "id": 3,
+      "name": "2025-09-30-petcho-line-ad-4",
+      "filename": "2025-09-30-petcho-line-ad-4.jpg",
+      "imageId": "",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": false,
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "id": 3,
+      "name": "Line-Card massage-pet-1-01",
+      "filename": "Line-Card massage-pet-1-01.jpg",
+      "imageId": "",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": false,
+      "width": 5550,
+      "height": 5000
+    },
+    {
+      "id": 3,
+      "name": "Line-Card massage-pet-1-02",
+      "filename": "Line-Card massage-pet-1-02.jpg",
+      "imageId": "",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": false,
+      "width": 5550,
+      "height": 5000
+    },
+    {
+      "id": 3,
+      "name": "Line-Card massage-pet-1-03",
+      "filename": "Line-Card massage-pet-1-03.jpg",
+      "imageId": "",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": false,
+      "width": 5550,
+      "height": 5000
+    },
+    {
+      "id": 3,
+      "name": "Line-Card massage-pet-1-04",
+      "filename": "Line-Card massage-pet-1-04.jpg",
+      "imageId": "",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": false,
+      "width": 5550,
+      "height": 5000
+    },
+    {
+      "id": 3,
+      "name": "Line-Card massage-pet-1-05",
+      "filename": "Line-Card massage-pet-1-05.jpg",
+      "imageId": "",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": false,
+      "width": 1332,
+      "height": 1200
+    },
+    {
+      "id": 3,
+      "name": "PET-CATLITTER09-p1",
+      "filename": "PET-CATLITTER09-p1.jpg",
+      "imageId": "",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": false,
+      "width": 1000,
+      "height": 1000
+    },
+    {
+      "id": 3,
+      "name": "PET-CLEAN110-P4",
+      "filename": "PET-CLEAN110-P4.jpg",
+      "imageId": "",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": false,
+      "width": 1200,
+      "height": 1200
+    },
+    {
+      "id": 3,
+      "name": "Petcho-Cover-live-Shopee1",
+      "filename": "Petcho-Cover-live-Shopee1.jpg",
+      "imageId": "",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": false,
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "id": 3,
+      "name": "Petcho-ads-ตัวแทนจำหน่าย-1",
+      "filename": "Petcho-ads-ตัวแทนจำหน่าย-1.jpg",
+      "imageId": "",
+      "duration": 10,
+      "active": true,
+      "uploadedToRoblox": false,
+      "width": 1080,
+      "height": 1080
+    }
+  ]
+}
